@@ -65,6 +65,7 @@
 - [OpenHTF](https://github.com/google/openhtf) - Python hardware testing framework from Google designed for automated manufacturing tests and hardware-in-the-loop testing.
 - [OnMCU](https://github.com/onmcu/onmcu-rs) - CLI for remote MCU development, flashing, and testing on real hardware hosted on the OnMCU platform.
 - [SiliconRig](https://github.com/raws-labs/srig-cli) - CLI, Python SDK, and GitHub Action for flashing and testing firmware on real boards (ESP32-S3, STM32, RP2350) hosted on the SiliconRig platform.
+- [hil-attest](https://github.com/jay28panchal/hil-attest) - Records which firmware image passed a hardware-in-the-loop run as a verifiable in-toto Test Result, with a pytest plugin and a GitHub Action.
 
 ## Examples and Reference Projects
 
