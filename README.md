@@ -70,3 +70,4 @@
 
 - [NASA JPL's F Prime](https://github.com/nasa/fprime) - NASA's open-source C++ flight software framework, extensively tested and validated.
 - [LVGL](https://github.com/lvgl/lvgl) - Embedded GUI library written in C, extensively using unit tests and automated integration testing.
+- [The Third Light](https://github.com/blackravenai/circuit-quest-breadboard-lab/tree/main/pass-the-blink/third-light/test) - Tests Arduino Uno output timing in AVR8js and shows how counting flashes can miss a pulse-width error.
