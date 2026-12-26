@@ -61,6 +61,7 @@
 
 ## Test Automation and Hardware-in-the-Loop
 
+- [Ferqon](https://revyrlabs.com/product) - Self-hosted hardware lab platform for sharing embedded boards, flashing firmware, and running tests from a browser or CLI.
 - [Labgrid](https://github.com/labgrid-project/labgrid) - Python-based automation framework for hardware-in-the-loop testing, integrates smoothly with continuous integration.
 - [OpenHTF](https://github.com/google/openhtf) - Python hardware testing framework from Google designed for automated manufacturing tests and hardware-in-the-loop testing.
 - [OnMCU](https://github.com/onmcu/onmcu-rs) - CLI for remote MCU development, flashing, and testing on real hardware hosted on the OnMCU platform.
